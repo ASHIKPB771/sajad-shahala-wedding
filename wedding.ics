@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//EMI Design Lab//Wedding//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:sajad-shahala-20261220@emidesignlab
+DTSTAMP:20261216T000000Z
+DTSTART:20261220T053000Z
+DTEND:20261220T093000Z
+SUMMARY:Wedding of Sajad & Shahala Sheri
+LOCATION:Delta Auditorium\, Puthanpeedika\, Parappanangadi
+DESCRIPTION:Map: https://maps.app.goo.gl/EdzW2nsu5hiXLLbB6
+URL:https://maps.app.goo.gl/EdzW2nsu5hiXLLbB6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Wedding of Sajad & Shahala Sheri tomorrow
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
