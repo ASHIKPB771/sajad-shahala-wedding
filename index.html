@@ -90,6 +90,7 @@ button:focus-visible,.btn:focus-visible{outline:3px solid var(--violet);outline-
 .hb.pop b{animation:pop .5s}
 @keyframes pop{0%{transform:scale(1.5);opacity:.3}100%{transform:none;opacity:1}}
 .cdnote{font:italic 500 17px "Cormorant Garamond",serif;color:var(--soft);margin:12px 0 0}
+.cdtz{font:500 12px Poppins,"Noto Sans Malayalam",sans-serif;color:var(--soft);margin:4px 0 0;letter-spacing:.04em}
 .down{margin-top:20px;font-size:13px;color:var(--soft);display:flex;flex-direction:column;align-items:center;gap:4px;text-decoration:none}
 .down svg{width:22px;height:22px;color:var(--pink);animation:dn 1.4s infinite}
 @keyframes dn{50%{transform:translateY(6px)}}
@@ -266,6 +267,7 @@ footer b{display:block;font:600 15px Poppins;background:linear-gradient(90deg,#6
     <p class="hij" data-t="hij">11 Rajab 1448</p>
     <div class="cd" id="cd"></div>
     <p class="cdnote" id="cdnote">until we say Qubool</p>
+    <p class="cdtz" data-t="cdtz">Counting down to 11:00 AM, India time (Kerala)</p>
     <a class="down" href="#letter"><span data-t="scroll">Scroll for the invitation</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg></a>
   </div>
 </section>
@@ -383,7 +385,7 @@ const T={
 en:{
   kicker:'Two hearts, one destiny',n1:'Sajad',n2:'Shahala Sheri',groom:'THE GROOM',bride:'THE BRIDE',again:'Watch again',
   dDay:'SUNDAY',dMon:'DEC 2026',hij:'11 Rajab 1448',units:['Days','Hours','Mins','Secs'],
-  cdnote:'until we say Qubool',today:'Today is the day! Alhamdulillah',after:'Alhamdulillah, they are married. Thank you for your duas.',scroll:'Scroll for the invitation',
+  cdnote:'until we say Qubool',cdtz:'Counting down to 11:00 AM, India time (Kerala)',today:'Today is the day! Alhamdulillah',after:'Alhamdulillah, they are married. Thank you for your duas.',scroll:'Scroll for the invitation',
   h1:"You're invited",s1:'Join us in celebrating a beautiful new beginning',
   inv:'With the blessings of Almighty Allah, we joyfully invite you and your family to celebrate the wedding of',
   par:'Mr. Hydros & Mrs. Soujath',paddr:'Vettikkuthi House, Chiramangalam, Thacharukandam',with:'&',
@@ -393,7 +395,7 @@ en:{
   h2:'Our little story',s2:'One balloon, three little chapters',tapme:'Tap the balloon',ch:'CHAPTER',
   h3:'Made for each other',s3:'Two souls, one heart, written by Allah',
   h4:'The wedding day',s4:"Mark your calendar, we're saving a seat for you",month:'December 2026',wd:['S','M','T','W','T','F','S'],
-  lTime:'TIME',lVenue:'VENUE',evTime:'11:00 AM to 3:00 PM',evDate:'Sunday, 20 December 2026',
+  lTime:'TIME',lVenue:'VENUE',evTime:'11:00 AM to 3:00 PM (India time)',evDate:'Sunday, 20 December 2026',
   venue:'Delta Auditorium',place:'Puthanpeedika, Parappanangadi',map:'Open in Google Maps',cal:'Save the date',
   h5:'Send your wishes',s5:'Write your wishes and duas for the couple, then send them to the family on WhatsApp.',wa:'Send on WhatsApp',lName:'YOUR NAME',lMsg:'YOUR WISHES',waTo:'Your wishes will go to',close:'Close the story',
   complL:'WITH BEST COMPLIMENTS',compl:'Oman Friends',credit:'Designed by',
@@ -408,7 +410,7 @@ en:{
 ml:{
   kicker:'രണ്ട് ഹൃദയങ്ങൾ, ഒരു വിധി',n1:'സജാദ്',n2:'ഷഹല ഷെറി',groom:'വരൻ',bride:'വധു',again:'വീണ്ടും കാണുക',
   dDay:'ഞായർ',dMon:'ഡിസം. 2026',hij:'1448 റജബ് 11',units:['ദിവസം','മണിക്കൂർ','മിനിറ്റ്','സെക്കൻഡ്'],
-  cdnote:'ഖബൂൽ പറയുന്ന നിമിഷം വരെ',today:'ഇന്നാണ് ആ സുദിനം! അൽഹംദുലില്ലാഹ്',after:'അൽഹംദുലില്ലാഹ്, അവർ വിവാഹിതരായി. നിങ്ങളുടെ ദുആകൾക്ക് നന്ദി.',scroll:'ക്ഷണക്കത്ത് കാണാൻ താഴേക്ക്',
+  cdnote:'ഖബൂൽ പറയുന്ന നിമിഷം വരെ',cdtz:'ഇന്ത്യൻ സമയം (കേരളം) രാവിലെ 11:00 വരെ',today:'ഇന്നാണ് ആ സുദിനം! അൽഹംദുലില്ലാഹ്',after:'അൽഹംദുലില്ലാഹ്, അവർ വിവാഹിതരായി. നിങ്ങളുടെ ദുആകൾക്ക് നന്ദി.',scroll:'ക്ഷണക്കത്ത് കാണാൻ താഴേക്ക്',
   h1:'സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു',s1:'ഒരു പുതിയ തുടക്കത്തിന്റെ സന്തോഷത്തിൽ പങ്കുചേരൂ',
   inv:'സർവ്വശക്തനായ അല്ലാഹുവിന്റെ അനുഗ്രഹത്താൽ, താഴെ പറയുന്നവരുടെ വിവാഹത്തിലേക്ക് നിങ്ങളെ കുടുംബസമേതം സ്നേഹപൂർവ്വം ക്ഷണിക്കുന്നു',
   par:'ഹൈദ്രോസ് & സൗജത്ത്',paddr:'വെട്ടിക്കുത്തി ഹൗസ്, ചിറമംഗലം, തച്ചറുകണ്ടം',with:'&',
@@ -418,7 +420,7 @@ ml:{
   h2:'ഞങ്ങളുടെ കൊച്ചു കഥ',s2:'ഒരു ബലൂൺ, മൂന്ന് കൊച്ചു അധ്യായങ്ങൾ',tapme:'ബലൂൺ തൊടുക',ch:'അധ്യായം',
   h3:'പരസ്പരം പടച്ചവർ',s3:'രണ്ട് മനസ്സുകൾ, ഒരു ഹൃദയം',
   h4:'വിവാഹ ദിനം',s4:'കലണ്ടറിൽ കുറിച്ചുവെക്കൂ, നിങ്ങൾക്കായി ഒരു ഇരിപ്പിടം കാത്തിരിക്കുന്നു',month:'ഡിസംബർ 2026',wd:['ഞാ','തി','ചൊ','ബു','വ്യാ','വെ','ശ'],
-  lTime:'സമയം',lVenue:'സ്ഥലം',evTime:'രാവിലെ 11:00 മുതൽ ഉച്ചയ്ക്ക് 3:00 വരെ',evDate:'2026 ഡിസംബർ 20, ഞായറാഴ്ച',
+  lTime:'സമയം',lVenue:'സ്ഥലം',evTime:'രാവിലെ 11:00 മുതൽ ഉച്ചയ്ക്ക് 3:00 വരെ (ഇന്ത്യൻ സമയം)',evDate:'2026 ഡിസംബർ 20, ഞായറാഴ്ച',
   venue:'ഡെൽറ്റ ഓഡിറ്റോറിയം',place:'പുത്തൻപീടിക, പരപ്പനങ്ങാടി',map:'Google Maps-ൽ തുറക്കുക',cal:'കലണ്ടറിൽ ചേർക്കുക',
   h5:'ആശംസകൾ അയക്കൂ',s5:'ദമ്പതികൾക്കുള്ള ആശംസകളും ദുആകളും എഴുതി WhatsApp വഴി കുടുംബത്തിന് അയക്കൂ.',wa:'WhatsApp-ൽ അയക്കുക',lName:'നിങ്ങളുടെ പേര്',lMsg:'നിങ്ങളുടെ ആശംസകൾ',waTo:'നിങ്ങളുടെ ആശംസകൾ ഈ നമ്പറിലേക്ക്',close:'കഥ അടയ്ക്കുക',
   complL:'ആശംസകളോടെ',compl:'ഒമാൻ സുഹൃത്തുക്കൾ',credit:'ഡിസൈൻ ചെയ്തത്',
@@ -524,10 +526,8 @@ function render(lang){
   document.querySelectorAll('.hb small').forEach((s,i)=>s.textContent=t.units[i]);
   $('fr').innerHTML=CFG.friends[lang].map((n,i)=>`<div>${heartSvg(['#ff4d8d','#a259ff','#ff8a5c'][i%3])}<span>${esc(n)}</span></div>`).join('');
   waLink();
-  $('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(t.calTitle)+'&dates='+CFG.calDates+'&location='+encodeURIComponent('Delta Auditorium, Puthanpeedika, Parappanangadi')+'&details='+encodeURIComponent('https://maps.app.goo.gl/EdzW2nsu5hiXLLbB6');
-  if(/Android/i.test(navigator.userAgent)){const g=$('cal').href,b=Date.parse('2026-12-20T05:30:00Z'),e=Date.parse('2026-12-20T09:30:00Z');
-    $('cal').href='intent:#Intent;action=android.intent.action.INSERT;type=vnd.android.cursor.item/event;S.title='+encodeURIComponent(t.calTitle)+';S.eventLocation='+encodeURIComponent('Delta Auditorium, Puthanpeedika, Parappanangadi')+';S.description='+encodeURIComponent('https://maps.app.goo.gl/EdzW2nsu5hiXLLbB6')+';l.beginTime='+b+';l.endTime='+e+';S.browser_fallback_url='+encodeURIComponent(g)+';end';$('cal').removeAttribute('target')}
-  if(/iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent)&&'ontouchend' in document){$('cal').href='wedding.ics';$('cal').removeAttribute('target')}
+  $('cal').href='https://calendar.google.com/calendar/render?action=TEMPLATE&text='+encodeURIComponent(t.calTitle)+'&dates='+CFG.calDates+'&ctz=Asia/Kolkata&location='+encodeURIComponent('Delta Auditorium, Puthanpeedika, Parappanangadi')+'&details='+encodeURIComponent('https://maps.app.goo.gl/EdzW2nsu5hiXLLbB6');
+  if(/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(/Macintosh/.test(navigator.userAgent)&&'ontouchend' in document)){$('cal').href='wedding.ics';$('cal').removeAttribute('target')}
   names();cal();story();
   if(target>Date.now())$('cdnote').textContent=t.cdnote;
   tick();
